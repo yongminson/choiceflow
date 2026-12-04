@@ -1,6 +1,5 @@
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
-import { VisitorTracker } from "@/components/visitor-tracker";
 import { AdminFloatingWidget } from "@/components/admin-floating-widget";
 import type { Metadata } from "next";
 import { Noto_Sans_KR, Plus_Jakarta_Sans } from "next/font/google";
@@ -77,7 +76,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-[--surface] antialiased">
         <PlatformRuntimeMarker />
         <TossLinkBridge />
-        <VisitorTracker />
+        {/* 서비스 종료(2026-12-04) 뒤로는 방문 기록을 더 모으지 않는다. */}
         <AdminFloatingWidget />
         <CreditsRefreshProvider>
           <BillingProvider>
